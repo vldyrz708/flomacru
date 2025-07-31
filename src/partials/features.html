@@ -1,98 +1,154 @@
-<section id="features" class="py-24 text-center">
-  <span class="clip-tag mx-auto mb-4">Cómo funciona</span>
-  <h2 class="text-3xl md:text-4xl font-semibold">
-    ¿Qué puedes hacer con TIMBRADO.IO?
+<!-- Tipografía y animaciones -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+
+<style>
+  body { font-family: 'Poppins', sans-serif; }
+  #corteCarousel::-webkit-scrollbar { display: none; }
+  #corteCarousel { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+
+<section id="features" class="pt-24 pb-16 px-6 text-black bg-transparent">
+
+ <!-- Título + Botones -->
+<div class="max-w-7xl mx-auto mb-6 flex items-center justify-between">
+  <h2 class="text-3xl sm:text-4xl">
+    Corte de precisión (láser, plasma y oxicorte)
   </h2>
-  <p class="mt-2 text-slate-600">
-    Comience a organizar sus procesos sin esfuerzo.
-  </p>
+  <div class="flex gap-4 mr-[32px]">
+    <!-- Botón anterior -->
+    <button id="prevBtn"
+      class="w-10 h-10 flex items-center justify-center bg-[#f7f7f7] text-black border border-[#e0e0e0] rounded-md">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
 
-  <div
-    class="mt-12 grid gap-8 max-w-6xl mx-auto sm:grid-cols-2 lg:grid-cols-12 grid-flow-dense"
-  >
-    <!-- Card 1 -->
-    <article
-      data-aos="fade-up"
-      class="bg-white border border-slate-100 rounded-xl p-5 hover:shadow-lg transition flex flex-col sm:col-span-1 lg:col-span-4"
-    >
-      <h3 class="font-semibold text-left">Manejo de Workspaces</h3>
-      <p class="text-sm text-slate-600 text-left mb-4">
-        Organiza tu operación en espacios de trabajo separados por área,
-        sucursal o empresa.
-      </p>
-      <img
-        src="./images/features/workspaces.png"
-        alt="Workspaces"
-        class="w-full rounded-lg object-cover h-48 mt-auto"
-      />
-    </article>
-
-    <!-- Card 2 -->
-    <article
-      data-aos="fade-up"
-      class="bg-white border border-slate-100 rounded-xl p-5 hover:shadow-lg transition flex flex-col sm:col-span-1 lg:col-span-4"
-    >
-      <h3 class="font-semibold text-left">Estatus de Transacciones</h3>
-      <p class="text-sm text-slate-600 text-left mb-4">
-        Visualiza en tiempo real el estado de cada factura.
-      </p>
-      <img
-        src="./images/features/transactions.png"
-        alt="Transactions"
-        class="w-full rounded-lg object-cover h-48 mt-auto"
-      />
-    </article>
-
-    <!-- Card 3 -->
-    <article
-      data-aos="fade-up"
-      class="bg-white border border-slate-100 rounded-xl p-5 hover:shadow-lg transition flex flex-col sm:col-span-1 lg:col-span-4"
-    >
-      <h3 class="font-semibold text-left">
-        Creación, Registro y Estadísticas de Facturas
-      </h3>
-      <p class="text-sm text-slate-600 text-left mb-4">
-        Control total del ciclo de vida de tus facturas internas.
-      </p>
-      <img
-        src="./images/features/invoices.png"
-        alt="Invoices"
-        class="w-full rounded-lg object-cover h-48 mt-auto"
-      />
-    </article>
-
-    <!-- Card 4 -->
-    <article
-      data-aos="fade-up"
-      class="bg-white border border-slate-100 rounded-xl p-5 hover:shadow-lg transition flex flex-col sm:col-span-2 lg:col-span-6"
-    >
-      <h3 class="font-semibold text-left">
-        Historial y Generación de Certificados
-      </h3>
-      <p class="text-sm text-slate-600 text-left mb-4">
-        Lleva un registro detallado de cada documento.
-      </p>
-      <img
-        src="./images/features/certificates.png"
-        alt="Certificates"
-        class="w-full rounded-lg object-cover h-64 mt-auto"
-      />
-    </article>
-
-    <!-- Card 5 -->
-    <article
-      data-aos="fade-up"
-      class="bg-white border border-slate-100 rounded-xl p-5 hover:shadow-lg transition flex flex-col sm:col-span-2 lg:col-span-6"
-    >
-      <h3 class="font-semibold text-left">Dashboard con Reportes</h3>
-      <p class="text-sm text-slate-600 text-left mb-4">
-        Toma decisiones basadas en datos con visualizaciones claras.
-      </p>
-      <img
-        src="./images/features/reports.png"
-        alt="Reports"
-        class="w-full rounded-lg object-cover h-64 mt-auto"
-      />
-    </article>
+    <!-- Botón siguiente -->
+    <button id="nextBtn"
+      class="w-10 h-10 flex items-center justify-center bg-[#f7f7f7] text-black border border-[#e0e0e0] rounded-md">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
   </div>
+</div>
+
+  <!-- Carrusel -->
+  <div id="corteCarousel" class="flex gap-6 overflow-x-auto snap-x snap-mandatory max-w-7xl mx-auto pb-4">
+    <div class="min-w-[340px] h-[400px] overflow-hidden snap-start bg-white text-black shadow-lg" data-aos="fade-left">
+      <img src="./images/cortede/image.png" class="w-full h-48 object-cover" />
+      <div class="p-4 text-sm leading-snug">
+        Laser de 22kw, cama intercambiable<br>
+        de 96” x 240”, cabina cerrada,<br>
+        capacidad de corte de hasta 2.5” de<br>
+        acero al carbono.
+      </div>
+    </div>
+    <div class="min-w-[340px] h-[400px] overflow-hidden snap-start bg-white text-black shadow-lg" data-aos="fade-left" data-aos-delay="100">
+      <img src="./images/cortede/image1.png" class="w-full h-48 object-cover" />
+      <div class="p-4 text-sm leading-snug">
+        Laser de 6kw, cama intercambiable<br>
+        de 48” x 120”, cabina cerrada,<br>
+        capacidad de corte de hasta 1” de<br>
+        acero al carbono.
+      </div>
+    </div>
+    <div class="min-w-[340px] h-[400px] overflow-hidden snap-start bg-white text-black shadow-lg" data-aos="fade-left" data-aos-delay="200">
+      <img src="./images/cortede/image2.png" class="w-full h-48 object-cover" />
+      <div class="p-4 text-sm leading-snug">
+        Laser de 3kw, cama intercambiable<br>
+        de 60” x 120”, cabina cerrada,<br>
+        capacidad de corte de hasta 1” de<br>
+        acero al carbono.
+      </div>
+    </div>
+    <div class="min-w-[340px] h-[400px] overflow-hidden snap-start bg-white text-black shadow-lg" data-aos="fade-left" data-aos-delay="300">
+      <img src="./images/cortede/laserScanning.png" class="w-full h-48 object-cover" />
+      <div class="p-4 text-sm leading-snug">
+        Laser Scanning Cutting de 3kw,<br>
+        cama de 60” x 120”, cabina cerrada,<br>
+        corte de hasta 1” de acero al carbono<br>
+        y materiales reflectantes.
+      </div>
+    </div>
+  </div>
+
+  <!-- Conformado -->
+  <div class="max-w-7xl mx-auto mt-20">
+    <h2 class="text-3xl sm:text-4xl mb-8">Conformado</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up">
+        <img src="./images/cortede/prensaCNCBAYKAL.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Prensa CNC BAYKAL<br>300 Ton. Bancada de 4000 mm.</div>
+      </div>
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/cortede/prensamecanica.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Prensa mecánica<br>80 Ton. Bancada 1000 mm.</div>
+      </div>
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+        <img src="./images/cortede/prensaCNC.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Prensa CNC DURMAN<br>400 Ton. Bancada de 4000 mm.</div>
+      </div>
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+        <img src="./images/cortede/prensaMVD.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Prensa MVD<br>220 Ton. CNC de 5 ejes de 3 metros</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Maquinados CNC -->
+  <div class="max-w-7xl mx-auto mt-20">
+    <h2 class="text-3xl sm:text-4xl mb-8">Maquinados CNC</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up">
+        <img src="./images/cortede/MAZAK.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">MAZAK VTC-20C<br>(X=1660 mm, Y=510 mm, Z=690 mm)</div>
+      </div>
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/cortede/CNC.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">CNC MCV – 610<br>(X=600 mm, Y=400 mm, Z=450 mm)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Soldadura -->
+  <div class="max-w-7xl mx-auto mt-20">
+    <h2 class="text-3xl sm:text-4xl mb-8">Soldadura MIG, TIG y electrodo</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up">
+        <img src="./images/cortede/brazos.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Brazos Robóticos</div>
+      </div>
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/cortede/estaciones.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Estaciones de Soldadura</div>
+      </div>
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+        <img src="./images/cortede/suldadora.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Soldadura MIG, TIG (Aluminio e inoxidable), MAW y Arco Sumergido</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Granallado -->
+  <div class="max-w-7xl mx-auto mt-20">
+    <h2 class="text-3xl sm:text-4xl mb-8">Granallado para limpieza y preparación de superficies</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white text-black shadow-lg overflow-hidden" data-aos="fade-up">
+        <img src="./images/cortede/cabina.png" class="w-full h-48 object-cover" />
+        <div class="p-4 text-sm">Cabina de granalla de 5x5x4 metros</div>
+      </div>
+    </div>
+  </div>
+
 </section>
+
+<!-- Script AOS y Flechas -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true });
+  const container = document.getElementById("corteCarousel");
+  document.getElementById("prevBtn").onclick = () => container.scrollBy({ left: -360, behavior: 'smooth' });
+  document.getElementById("nextBtn").onclick = () => container.scrollBy({ left: 360, behavior: 'smooth' });
+</script>

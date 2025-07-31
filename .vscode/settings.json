@@ -1,0 +1,8 @@
+{
+    "liveshare.allowGuestTaskControl": true,
+    "liveshare.launcherClient": "web",
+    "liveshare.comments": false,
+    "liveshare.autoShareTerminals": true,
+    "liveshare.anonymousGuestApproval": "accept",
+    "liveshare.connectionMode": "relay"
+}
