@@ -1,29 +1,42 @@
 <!DOCTYPE html>
 <html lang="es">
-  @@include("partials/head.html")
+@@include("partials/head.html")
 
-  <body class="font-inter antialiased text-slate-900">
-    @@include("partials/navbar.html")
-    @@include("partials/inicio-flomacru.html")
-    @@include("partials/acerca-de-flomacru.html")
-    @@include("partials/filosofia.html")
-    @@include("partials/servicios.html")
-    @@include("partials/features.html")
-    @@include("partials/pintura.html")
-    @@include("partials/potencia-flomacru.html")
-    @@include("partials/porque.html")
-    @@include("partials/preguntas.html")
-    @@include("partials/form-flomacru.html")
-    @@include("partials/footer.html")
+<body class="font-inter antialiased text-slate-900">
+  @@include("partials/navbar.html")
+  @@include("partials/inicio-flomacru.html")
+  @@include("partials/acerca-de-flomacru.html")
+  @@include("partials/filosofia.html")
+  @@include("partials/servicios-flomacru.html")
+  @@include("partials/maquinas-flomacru.html")
+  @@include("partials/herramientas-flomacru.html")
+  @@include("partials/potencia-flomacru.html")
+  @@include("partials/porque-flomacru.html")
+  @@include("partials/iso-flomacru.html")
+  @@include("partials/preguntas-flomacru.html")
+  @@include("partials/form-flomacru.html")
+  @@include("partials/footer.html")
+  @@include("partials/whatsapp-float-flomacru.html")
 
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"
-    ></script>
-    <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<!-- Estilos específicos de la sección “Inicio” -->
+<link rel="stylesheet" href="./styles/inicio.css">
 
-    <!-- 💡 tu script propio al final, también con defer -->
-    <script defer src="./scripts/scripts.js"></script>
-    <script src="./scripts/filosofia/script.js"></script>
-  </body>
+  <script defer src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script defer src="./scripts/scripts.js"></script>
+  <script src="../scripts/potencia-flomacru/potencia-flomacru.js"></script>
+  <script src="./scripts/filosofia/script.js"></script>
+  <script src="../scripts/form-flomacru/form-flomacru.js"></script>
+  <script src="../scripts/inicio-flomacru/inicio-flomacru.js"></script>
+  <script src="../scripts/porque-flomacru/porque-flomacru.js"></script>
+  <script src="../scripts/preguntas/preguntas-flomacru.js"></script>
+  <script src="../scripts/preguntas/animacion.js"></script>
+  <script>AOS.init();</script>
+  <script src="../scripts/caruceles.js"></script>
+  <script src="../scripts/carrucelPintura.js"></script>
+  <script src="../scripts/footer/footer-flomacru.js"></script>
+  <script src="../scripts/footer/texto-flomacru.js"></script>
+
+</body>
+
 </html>

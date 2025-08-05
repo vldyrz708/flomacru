@@ -1,44 +1,41 @@
-<header class="fixed inset-x-0 top-0 z-50 bg-white backdrop-blur
-               border-b border-slate-100">
-  <div
-    class="mx-auto w-full flex items-center justify-between
-           h-14 sm:h-16 px-4 sm:px-6 lg:px-10 xl:px-20">
-
-    <!-- Brand -->
-    <a href="#hero" class="flex items-center shrink-0">
-      <img src="../images/navbar/Logo.png" alt="FLOMACRU"
-           class="h-8 sm:h-10 lg:h-12 w-auto select-none">
+<header id="nav-flomacru" class="fixed inset-x-0 top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-100">
+  <div class="mx-auto w-full flex items-center justify-between h-16 sm:h-20 px-4 sm:px-6 lg:px-10 xl:px-20">
+    <a href="#inicio-flomacru" class="flex items-center shrink-0">
+      <img src="../images/navbar/Logo.png" alt="FLOMACRU" class="h-10 sm:h-12 lg:h-14 w-auto select-none">
     </a>
 
-    <!-- Botón hamburguesa -->
-    <button id="menuToggle" aria-label="Abrir menú"
-            class="md:hidden p-2 rounded focus:outline-none
-                   focus:ring-2 focus:ring-sky-500">
-      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none"
-           stroke="currentColor" stroke-width="2"
-           stroke-linecap="round" stroke-linejoin="round">
-        <path d="M4 6h16M4 12h16M4 18h16"/>
+    <button type="button" id="menuToggle" aria-label="Abrir menú"
+      class="md:hidden p-2 rounded focus:outline-none focus:ring-2 focus:ring-sky-500">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-slate-700" fill="none" viewBox="0 0 24 24"
+        stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
       </svg>
     </button>
 
-    <!-- Menú -->
     <nav id="navMenu"
-         class="absolute inset-x-4 top-14
-                flex flex-col gap-3
-                bg-white/95 rounded-lg shadow-lg p-4
-                text-base font-medium
-                opacity-0 pointer-events-none -translate-y-3
-                transition-all duration-300
-
-                md:static md:flex md:flex-row md:items-center
-                md:gap-8 md:bg-transparent md:p-0 md:shadow-none
-                md:opacity-100 md:pointer-events-auto md:translate-y-0">
-
-      <a href="#inicio-flomacru"      class="py-1 hover:text-sky-500 transition">Inicio</a>
-      <a href="#acerca-de-flomacru"     class="py-1 hover:text-sky-500 transition">Acerca&nbsp;de</a>
-      <a href="#servicios" class="py-1 hover:text-sky-500 transition">Servicios</a>
-      <a href="#faq"       class="py-1 hover:text-sky-500 transition">Preguntas</a>
-      <a href="#contact"   class="py-1 hover:text-sky-500 transition">Contacto</a>
+      class="absolute inset-x-4 top-16 sm:top-20 flex flex-col gap-3 bg-white/95 rounded-lg shadow-lg p-4 text-lg font-medium opacity-0 pointer-events-none
+             md:static md:flex md:flex-row md:items-center md:gap-8 md:bg-transparent md:p-0 md:shadow-none md:opacity-100 md:pointer-events-auto md:translate-y-0">
+      <a href="#inicio-flomacru" data-link="inicio-flomacru"
+        class="nav-link py-2 text-slate-700 hover:text-black transition text-lg">
+        Inicio
+      </a>
+      <a href="#acerca-de-flomacru" data-link="acerca-de-flomacru filosofia-flomacru"
+        class="nav-link py-2 text-slate-700 hover:text-black transition text-lg">
+        Acerca&nbsp;de
+      </a>
+      <a href="#servicios-flomacru"
+        data-link="servicios-flomacru maquinas-flomacru herramientas-flomacru"
+        class="nav-link py-2 text-slate-700 hover:text-black transition text-lg">
+        Servicios
+      </a>
+      <a href="#preguntas-flomacru" data-link="porque-flomacru preguntas-flomacru"
+        class="nav-link py-2 text-slate-700 hover:text-black transition text-lg">
+        Preguntas
+      </a>
+      <a href="#formulario-contacto-flomacru" data-link="formulario-contacto-flomacru"
+        class="nav-link py-2 text-slate-700 hover:text-black transition text-lg">
+        Contacto
+      </a>
     </nav>
   </div>
-</header>
+</header> 

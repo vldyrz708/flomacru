@@ -1,45 +1,65 @@
-<section id="inicio-flomacru" class="relative isolate overflow-hidden flex items-center min-h-screen">
-  <!-- Fondo y degradado -->
-  <span class="absolute inset-0 -scale-x-100
-  bg-[url('../images/inicio/fondo-principal.png')]
-  bg-center bg-cover bg-no-repeat">
-</span>
-  <!-- Degradado solo sobre fondo -->
-  <span class="absolute inset-x-0 bottom-0 h-[30vh] sm:h-[25vh] md:h-[20vh] bg-gradient-to-t from-black/90 to-transparent pointer-events-none z-0"></span>
+<section id="inicio-flomacru" class="section-observed pt-0"> <!-- quitamos animate-slide-fade-up -->
+  <div class="hero-wrapper">
+    <div class="hero-inner">
 
-  <!-- Contenido -->
-  <div class="relative z-10 w-full pt-[25px] px-4 sm:px-6 md:px-10 lg:px-20 xl:px-28 grid grid-cols-1 2xl:grid-cols-[minmax(0,1fr)_auto] gap-y-10 2xl:gap-x-16">
+      <!-- TEXTO -->
+      <div class="hero-text
+                  opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+        <h1 class="hero-title">
+          <span class="hero-line">Soluciones Metalmecánicas</span>
+          <span class="hero-line">con Excelencia y Calidad</span>
+        </h1>
 
-    <!-- Texto + CTAs -->
-    <div class="mx-auto pt-[29px] lg:mx-0 text-center lg:text-left w-full lg:w-[90%] xl:w-[1200px]">
-      <h1 class="font-syne font-bold tracking-tight leading-tight text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-[78px]">
-        Soluciones Metalmecánicas<br>con Excelencia y Calidad
-      </h1>
-      <p class="mt-6 text-white/90 font-montserrat max-w-[1080px] text-[16px] sm:text-[18px] md:text-[20px] lg:text-[30px]">
-        Corte, dobles, soldadura, maquinado, entre muchos otros, donde el metal
-        cobra vida, fabricando excelencia y construyendo confianza.
-      </p>
+        <p class="hero-desc">
+          <span class="hero-desc-line">
+            Corte, dobles, soldadura, maquinado, entre muchos otros, donde el
+          </span>
+          <span class="hero-desc-line">
+            metal cobra vida, fabricando excelencia y construyendo confianza.
+          </span>
+        </p>
 
-      <!-- BOTONES -->
-      <div class="pt-[130px] mt-8 flex flex-col sm:flex-row gap-4 w-full">
-        <a href="tel:+527915962075" class="flex-1 h-14 md:h-16 inline-flex items-center justify-center gap-2 rounded bg-[#1A71B8] text-white hover:bg-[#165e99] active:scale-95 transition">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M18.6567 13.7822L14.6527 12.0662C14.4816 11.9933 14.2915 11.978 14.111 12.0224C13.9305 12.0669 13.7693 12.1689 13.6517 12.3129L11.8785 14.4793C9.0956 13.1672 6.85603 10.9277 5.54394 8.1448L7.71038 6.3716C7.8547 6.25423 7.95684 6.09303 8.00135 5.91241C8.04586 5.73179 8.03031 5.54159 7.95706 5.3706L6.24106 1.36661C6.16067 1.18229 6.01847 1.0318 5.839 0.941081C5.65953 0.850367 5.45403 0.825118 5.25794 0.869689L1.53995 1.72769C1.35089 1.77134 1.18222 1.87779 1.06145 2.02966C0.940682 2.18153 0.874956 2.36985 0.875 2.56388C0.875 11.7337 8.30741 19.1518 17.463 19.1518C17.6571 19.152 17.8455 19.0863 17.9974 18.9655C18.1493 18.8447 18.2558 18.676 18.2995 18.4869L19.1575 14.7689C19.2018 14.5719 19.176 14.3655 19.0846 14.1854C18.9932 14.0054 18.8419 13.8628 18.6567 13.7822Z" fill="white"/>
-          </svg>
-          791 596 2075 / +52 775 108 0320
-        </a>
-        <a href="#contact" class="flex-1 h-14 md:h-16 inline-flex items-center justify-center gap-2 rounded border-2 border-white text-white hover:bg-white/10 active:scale-95 transition">
-          <svg width="17" height="24" viewBox="0 0 17 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M16.5293 5.37952L12.2369 1.08279C12.0396 0.885489 11.7722 0.775879 11.4916 0.775879H11.2241V6.38794H16.8362V6.12049C16.8362 5.84427 16.7266 5.57682 16.5293 5.37952ZM9.82111 6.73869V0.775879H1.05226C0.469133 0.775879 0 1.24501 0 1.82814V22.1719C0 22.755 0.469133 23.2241 1.05226 23.2241H15.7839C16.367 23.2241 16.8362 22.755 16.8362 22.1719V7.79095H10.8734C10.2946 7.79095 9.82111 7.31744 9.82111 6.73869ZM2.80603 3.93266C2.80603 3.73887 2.96299 3.58191 3.15678 3.58191H6.66432C6.85811 3.58191 7.01508 3.73887 7.01508 3.93266V4.63417C7.01508 4.82796 6.85811 4.98492 6.66432 4.98492H3.15678C2.96299 4.98492 2.80603 4.82796 2.80603 4.63417V3.93266ZM2.80603 7.4402V6.73869C2.80603 6.5449 2.96299 6.38794 3.15678 6.38794H6.66432C6.85811 6.38794 7.01508 6.5449 7.01508 6.73869V7.4402C7.01508 7.63399 6.85811 7.79095 6.66432 7.79095H3.15678C2.96299 7.79095 2.80603 7.63399 2.80603 7.4402ZM9.1196 19.0098V20.0673C9.1196 20.2611 8.96264 20.4181 8.76884 20.4181H8.06734C7.87355 20.4181 7.71658 20.2611 7.71658 20.0673V19.0024C7.22158 18.9769 6.74017 18.8042 6.34119 18.5047C6.1702 18.3763 6.16143 18.1202 6.3162 17.9725L6.83137 17.481C6.95282 17.3652 7.13346 17.36 7.27551 17.449C7.44519 17.5551 7.63766 17.6121 7.83759 17.6121H9.07005C9.35504 17.6121 9.58742 17.3525 9.58742 17.0338C9.58742 16.7729 9.42914 16.5431 9.2029 16.4756L7.22991 15.8837C6.41485 15.6391 5.84531 14.8569 5.84531 13.9813C5.84531 12.9063 6.68054 12.0329 7.71615 12.0053V10.9477C7.71615 10.7539 7.87311 10.597 8.0669 10.597H8.76841C8.9622 10.597 9.11916 10.7539 9.11916 10.9477V12.0127C9.61416 12.0381 10.0956 12.2105 10.4946 12.5103C10.6655 12.6388 10.6743 12.8949 10.5195 13.0426L10.0044 13.5341C9.88293 13.6499 9.70229 13.6551 9.56023 13.5661C9.39056 13.4596 9.19808 13.403 8.99815 13.403H7.76569C7.4807 13.403 7.24833 13.6626 7.24833 13.9813C7.24833 14.2422 7.4066 14.4719 7.63284 14.5395L9.60583 15.1314C10.4209 15.376 10.9904 16.1582 10.9904 17.0338C10.9904 18.1093 10.1552 18.9822 9.1196 19.0098Z" fill="white"/>
-</svg>
-          Solicita una cotización
-        </a>
+        <!-- BOTONES -->
+        <div class="flex flex-col items-center justify-center
+                    gap-3 sm:flex-row sm:gap-4
+                    sm:items-center sm:justify-center
+                    xl:items-start xl:justify-start mt-10
+                    opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+
+          <!-- Botón primario -->
+          <a href="tel:+527915962075"
+             class="inline-flex items-center justify-center
+                    w-full sm:w-auto h-12 sm:h-14
+                    px-6 sm:px-8 text-base sm:text-lg font-medium font-[Montserrat]
+                    text-white bg-[#1A71B8] rounded-md shadow-md
+                    active:scale-95 transition hover:bg-[#165e99]">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M18.6567 13.7822L14.6527 12.0662C14.4816 11.9933 14.2915 11.978 14.111 12.0224C13.9305 12.0669 13.7693 12.1689 13.6517 12.3129L11.8785 14.4793C9.0956 13.1672 6.85603 10.9277 5.54394 8.1448L7.71038 6.3716C7.8547 6.25423 7.95684 6.09303 8.00135 5.91241C8.04586 5.73179 8.03031 5.54159 7.95706 5.3706L6.24106 1.36661C6.16067 1.18229 6.01847 1.0318 5.839 0.941081C5.65953 0.850367 5.45403 0.825118 5.25794 0.869689L1.53995 1.72769C1.35089 1.77134 1.18222 1.87779 1.06145 2.02966C0.940682 2.18153 0.874956 2.36985 0.875 2.56388C0.875 11.7337 8.30741 19.1518 17.463 19.1518C17.6571 19.152 17.8455 19.0863 17.9974 18.9655C18.1493 18.8447 18.2558 18.676 18.2995 18.4869L19.1575 14.7689C19.2018 14.5719 19.176 14.3655 19.0846 14.1854C18.9932 14.0054 18.8419 13.8628 18.6567 13.7822Z" fill="white"/>
+                      </svg>
+            &nbsp;791&nbsp;596&nbsp;2075&nbsp;/&nbsp;+52&nbsp;775&nbsp;108&nbsp;0320
+          </a>
+
+          <!-- Botón outline -->
+          <a href="#formulario-contacto-flomacru"
+             class="inline-flex items-center justify-center
+                    w-full sm:w-auto h-12 sm:h-14
+                    px-6 sm:px-12 text-base sm:text-lg font-medium font-[Montserrat]
+                    text-white bg-transparent border-2 border-white rounded-md shadow-md
+                    active:scale-95 transition hover:bg-white/10">
+                    <svg width="17" height="24" viewBox="0 0 17 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M16.5293 5.37952L12.2369 1.08279C12.0396 0.885489 11.7722 0.775879 11.4916 0.775879H11.2241V6.38794H16.8362V6.12049C16.8362 5.84427 16.7266 5.57682 16.5293 5.37952ZM9.82111 6.73869V0.775879H1.05226C0.469133 0.775879 0 1.24501 0 1.82814V22.1719C0 22.755 0.469133 23.2241 1.05226 23.2241H15.7839C16.367 23.2241 16.8362 22.755 16.8362 22.1719V7.79095H10.8734C10.2946 7.79095 9.82111 7.31744 9.82111 6.73869ZM2.80603 3.93266C2.80603 3.73887 2.96299 3.58191 3.15678 3.58191H6.66432C6.85811 3.58191 7.01508 3.73887 7.01508 3.93266V4.63417C7.01508 4.82796 6.85811 4.98492 6.66432 4.98492H3.15678C2.96299 4.98492 2.80603 4.82796 2.80603 4.63417V3.93266ZM2.80603 7.4402V6.73869C2.80603 6.5449 2.96299 6.38794 3.15678 6.38794H6.66432C6.85811 6.38794 7.01508 6.5449 7.01508 6.73869V7.4402C7.01508 7.63399 6.85811 7.79095 6.66432 7.79095H3.15678C2.96299 7.79095 2.80603 7.63399 2.80603 7.4402ZM9.1196 19.0098V20.0673C9.1196 20.2611 8.96264 20.4181 8.76884 20.4181H8.06734C7.87355 20.4181 7.71658 20.2611 7.71658 20.0673V19.0024C7.22158 18.9769 6.74017 18.8042 6.34119 18.5047C6.1702 18.3763 6.16143 18.1202 6.3162 17.9725L6.83137 17.481C6.95282 17.3652 7.13346 17.36 7.27551 17.449C7.44519 17.5551 7.63766 17.6121 7.83759 17.6121H9.07005C9.35504 17.6121 9.58742 17.3525 9.58742 17.0338C9.58742 16.7729 9.42914 16.5431 9.2029 16.4756L7.22991 15.8837C6.41485 15.6391 5.84531 14.8569 5.84531 13.9813C5.84531 12.9063 6.68054 12.0329 7.71615 12.0053V10.9477C7.71615 10.7539 7.87311 10.597 8.0669 10.597H8.76841C8.9622 10.597 9.11916 10.7539 9.11916 10.9477V12.0127C9.61416 12.0381 10.0956 12.2105 10.4946 12.5103C10.6655 12.6388 10.6743 12.8949 10.5195 13.0426L10.0044 13.5341C9.88293 13.6499 9.70229 13.6551 9.56023 13.5661C9.39056 13.4596 9.19808 13.403 8.99815 13.403H7.76569C7.4807 13.403 7.24833 13.6626 7.24833 13.9813C7.24833 14.2422 7.4066 14.4719 7.63284 14.5395L9.60583 15.1314C10.4209 15.376 10.9904 16.1582 10.9904 17.0338C10.9904 18.1093 10.1552 18.9822 9.1196 19.0098Z" fill="white"/>
+                      </svg>
+            &nbsp;Solicita&nbsp;una&nbsp;cotización
+          </a>
+        </div>
       </div>
-    </div>
 
-    <!-- Imagen ISO al mismo nivel -->
-    <div class="relative z-10 lg:static flex justify-center lg:justify-end">
-      <img src="../images/inicio/iso.png" alt="Certificación ISO 9001" class="w-40 sm:w-52 md:w-60 lg:w-[25vw] xl:w-[360px] 2xl:w-[500px] h-auto object-contain select-none" />
+      <!-- IMAGEN ISO -->
+      <div class="iso-wrap
+                  opacity-0 translate-y-10 transition-all duration-700 ease-out" data-animate>
+        <img src="../images/inicio/iso.png" alt="Certificación ISO 9001" class="iso-img" />
+      </div>
+
     </div>
   </div>
 </section>

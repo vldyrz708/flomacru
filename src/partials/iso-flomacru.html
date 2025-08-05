@@ -1,0 +1,54 @@
+<section id="certificacion-iso-flomacru"
+         class="section-observed relative w-full h-auto lg:h-[520px]
+                overflow-hidden font-[Montserrat] text-white">
+
+  <!-- Fondo + overlay oscuro -->
+  <img src="../images/iso-flomacru/fondo-iso-flomacru.png"
+       alt="Fondo ISO"
+       class="absolute inset-0 w-full h-full object-cover -z-10">
+  <span class="absolute inset-0 bg-black/50 -z-10"></span>
+
+  <!-- Contenido -->
+  <div class="relative z-10
+              w-full max-w-[430px] sm:max-w-[540px] lg:max-w-[1700px]
+              mx-auto px-5 sm:px-7 lg:px-7
+              py-12 sm:py-16
+              grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+
+    <!-- Texto (anima desde la derecha en desktop, desde abajo en móvil) -->
+    <div class="text-center lg:text-left space-y-4"
+         data-aos="fade-up"            
+         data-aos-lg="fade-right"
+         data-aos-duration="800"
+         data-aos-once="true">
+      <h2 class="font-bold leading-snug
+                 text-xl sm:text-2xl md:text-4xl lg:text-[46px]">
+        Obtuvimos en&nbsp;2021 la<br>
+        certificación ISO&nbsp;9001:2016 en<br>
+        Sistema de Gestión de Calidad,<br>
+        mejorando de forma continua.
+      </h2>
+    </div>
+
+    <!-- Imagen ISO (zoom suave) -->
+    <div class="flex justify-center lg:justify-end"
+         data-aos="zoom-in"
+         data-aos-delay="200"
+         data-aos-duration="700"
+         data-aos-once="true">
+      <img src="../images/iso-flomacru/iso-9001-flomacru.png"
+           alt="Certificación ISO 9001"
+           class="w-40 sm:w-52 md:w-64 lg:w-[380px] h-auto object-contain">
+    </div>
+
+  </div>
+</section>
+
+<!-- AOS init (asegúrate de tener la librería incluída) -->
+<script>
+  AOS.init({
+    once: true,          // anima solo la primera vez
+    duration: 700,       // tiempo base (ms)
+    offset: 80           // distancia antes de disparar (px)
+  });
+</script>

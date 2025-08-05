@@ -1,0 +1,4 @@
+.logo-glow:hover {
+    filter: drop-shadow(0 0 12px #ffffff);
+    transition: filter 0.4s ease;
+  }

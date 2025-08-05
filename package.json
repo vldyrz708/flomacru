@@ -5,7 +5,7 @@
     "@babel/plugin-transform-runtime": "^7.19.6",
     "@babel/preset-env": "^7.20.2",
     "@babel/register": "^7.18.9",
-    "@tailwindcss/postcss": "^4.0.17",
+    "@tailwindcss/postcss": "^4.1.11",
     "apache-server-configs": "^6.0.0",
     "autoprefixer": "^10.4.21",
     "browser-sync": "^2.27.11",
@@ -38,7 +38,7 @@
     "sass": "^1.77.4",
     "sw-precache": "5.2.1",
     "sw-toolbox": "^3.6.0",
-    "tailwindcss": "^4.1.10"
+    "tailwindcss": "^4.1.11"
   },
   "engines": {
     "node": ">=0.12"
